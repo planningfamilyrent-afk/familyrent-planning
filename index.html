@@ -441,16 +441,16 @@ body{font-family:'Poppins',sans-serif;background:var(--bg);min-height:100vh;padd
 .kal-view-toggle{display:flex;gap:4px}
 .kal-view-toggle button{font-size:11px;padding:4px 10px;border-radius:var(--rm);border:.5px solid var(--bm);background:var(--bg2);color:var(--tx2);cursor:pointer;font-family:'Poppins',sans-serif}
 .kal-view-toggle button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
-.kal-maand-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.kal-maand-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;width:100%;max-width:100%}
 .kal-dag-hdr{text-align:center;font-size:10px;font-weight:600;color:var(--tx3);padding:6px 0;text-transform:uppercase;letter-spacing:.5px}
-.kal-dag{min-height:72px;background:var(--bg2);border-radius:4px;padding:4px 5px;cursor:pointer;border:.5px solid transparent;transition:all .15s;position:relative}
+.kal-dag{min-height:72px;min-width:0;overflow:hidden;background:var(--bg2);border-radius:4px;padding:4px 5px;cursor:pointer;border:.5px solid transparent;transition:all .15s;position:relative}
 .kal-dag:hover{border-color:var(--sky);background:var(--bg1)}
 .kal-dag.vandaag{border-color:var(--sky);background:rgba(97,171,237,.08)}
 .kal-dag.andere-maand{opacity:.35}
 .kal-dag.druk{background:rgba(226,75,74,.06);border-color:rgba(226,75,74,.3)}
 .kal-dag-nr{font-size:12px;font-weight:600;color:var(--tx1);margin-bottom:3px;display:flex;align-items:center;justify-content:space-between}
 .kal-dag-nr.vandaag-nr{color:var(--sky)}
-.kal-dag-event{font-size:10px;font-weight:500;padding:2px 4px;border-radius:2px;margin-bottom:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer}
+.kal-dag-event{font-size:10px;font-weight:500;padding:2px 4px;border-radius:2px;margin-bottom:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer;max-width:100%}
 .kal-dag-event.lev{background:#B5D4F4;color:#0C447C}
 .kal-dag-event.oph{background:#CDECAA;color:#173404}
 [data-theme="dark"] .kal-dag-event.lev{background:#0C447C;color:#B5D4F4}
